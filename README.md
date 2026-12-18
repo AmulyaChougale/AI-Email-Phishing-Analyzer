@@ -102,10 +102,3 @@ The Streamlit dashboard provides visual insights into the emails analyzed during
 - Total Emails: Displays the number of emails analyzed in the current session.
 
 
-##  Security and Privacy
-
-- Avoid submitting confidential emails or sensitive personal data to external AI services unless authorized.
-- Never expose API keys or credentials in source code or public repositories.
-- Treat all detection results as risk indicators rather than definitive proof.
-- Verify suspicious emails through trusted channels before interacting with links or attachments.
-
